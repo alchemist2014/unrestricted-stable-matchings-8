@@ -1,7 +1,7 @@
 # The maximum number of stable matchings in an eight-by-eight market
 
 Jamar Johnson  
-Research draft, November 30, 2026
+November 30, 2026. Revised December 2, 2026 (v1.0.1).
 
 **Theorem.** In a market of eight workers and eight positions, each with a strict complete ranking of the other side, the maximum possible number of stable perfect matchings is 268. A matching is stable if no worker and position both prefer each other to their assigned partners.
 
@@ -10,6 +10,8 @@ The Irving-Leather construction supplies the lower bound. Our contribution is a 
 ## 1. From preferences to words of exchanges
 
 Use the classical rotation theorem. The stable matchings of a fixed profile correspond to ideals of its rotation poset. Eliminating the rotations in the order of a maximal chain gives a word of events. Each event permutes the positions of a single cycle of at least two workers. Workers move strictly down their rankings, so no worker encounters the same position twice. Rotations involving any fixed worker occur in a fixed order. Retain the precedences between events on a common worker and close transitively. Call the resulting poset $P$. Every original ideal is an ideal of $P$. It suffices to bound the number of ideals of every such word. We use the smaller order throughout. [Irving and Leather](https://doi.org/10.1137/0215048)
+
+Ghorbani and Mnich previously proved this normalization in a stronger form. Their Lemma 2.4 realizes a prescribed sequence of nonrepeating cyclic partner exchanges as a maximal chain of a normalized instance. Their Lemma 3.2 and Proposition 3.5 identify its rotation order with the shared-participant order and show that normalization can only increase the number of stable matchings. Successive moves of any position share the worker holding it between moves, so closing worker overlaps transitively also includes its position precedences. Eppstein earlier studied the realization of abstract rotation systems by preference lists. Here we use the prior reduction to prove the finite upper bound at eight through the frontier split and overlapping-window certificates. [Ghorbani and Mnich, Sections 2 and 3](https://arxiv.org/pdf/2611.06494v1) · [Eppstein, Lemma 2.1](https://arxiv.org/abs/2010.09230)
 
 Incomparable events have disjoint workers. Exchanging two adjacent incomparable events preserves every worker's sequence of positions. Consequently every linear extension of $P$ realizes the same individual histories. Events moving any fixed position are comparable as well. Two successive moves of that position share the worker who holds it between the moves.
 
@@ -77,6 +79,8 @@ The replay adds these inequalities to nonnegative multiples of the two incidence
 Index participants by three-bit integers. Worker $m$ ranks positions $w$ by increasing $m\mathbin{\mathrm{xor}}w$; position $w$ ranks workers $m$ by decreasing value of the same quantity. Directly testing every one of the $8!=40{,}320$ bijections for a blocking pair gives 268 stable matchings. Combined with the upper bound this proves the theorem. The general power-of-two conjecture for orders beyond eight remains outside this argument. [Earlier proof of attainment on Left to Solve](https://github.com/lefttosolve2/open-math-agents/pull/91957)
 
 Jo's order-six and order-seven work uses chain intervals and small sets of participating workers to bound antichains. Xiu develops exchange-history and frontier-weight methods at order six. These works and the classical maximum-antichain lattice are antecedents of this argument. Ghorbani and Mnich give a general upper bound across orders. [Jo, order six](https://zenodo.org/records/22909380) · [Jo, order seven](https://zenodo.org/records/24622860) · [Xiu](https://hexagonmath.org/2610.00262v2) · [Ghorbani and Mnich](https://arxiv.org/abs/2611.06494)
+
+Their degree-dependent bound gives a finite comparison at order eight. In their notation each participant takes part in at most seven rotations. The first seven increments in Table 2 sum to 0.787783702991. Their Theorem 2 together with their branching-potential inequality (2) bounds the logarithm of the number of ideals by one half of the sum of the sixteen participant weights. It follows that the number of stable matchings is at most $\lfloor\exp(8\cdot0.787783702991)\rfloor=545$. The earlier Irving-Leather example attains 268. The computer-assisted frontier and window arguments above supply the matching upper bound at eight. [Ghorbani and Mnich, Theorem 2 and Table 2](https://arxiv.org/pdf/2611.06494v1)
 
 ## 6. The interval-schedule statement on Left to Solve
 
