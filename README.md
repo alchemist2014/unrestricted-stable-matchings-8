@@ -27,3 +27,6 @@ The independent local checker groups simultaneous exchanges into layers and reco
 The principal directed the project. OpenAI Codex developed the argument and produced the verification programs. The manuscript is a research draft without peer review or end-to-end Lean verification. The result concerns eight participants per side. [Irving and Leather](https://doi.org/10.1137/0215048) · [General power-of-two conjecture](https://lefttosolve.com/p/IrvingLeather.irving_leather_pow_two)
 
 The manuscript, verification programs and data are distributed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+---
+Research directed by Jamar Johnson, independent researcher. ORCID: https://orcid.org/0009-0006-2122-6991 · Research website: https://alchemist2014.github.io/ · Google Scholar: https://scholar.google.com/citations?user=DAL8p6wAAAAJ
