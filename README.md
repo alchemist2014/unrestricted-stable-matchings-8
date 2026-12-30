@@ -1,5 +1,7 @@
 # Unrestricted eight-by-eight stable matching
 
+Paper: https://alchemist2014.github.io/papers/stable-matchings-eight/
+
 **The maximum is 268.** Eight workers and eight positions can have 268 stable perfect matchings under one fixed profile of strict complete preferences. This computer-assisted proof bounds every such profile. The Irving-Leather example already attained 268. Section 6 also proves the order-eight interval-schedule upper bound used on Left to Solve. [Manuscript](proof.md) · [Left to Solve order-eight statement](https://lefttosolve.com/p/IrvingLeather.irving_leather_pow_two.R1.H3.R1.H1)
 
 [Version history on Zenodo](https://doi.org/10.5281/zenodo.24682704) · [Revised typeset preprint](paper.pdf) · [TeX source](paper.tex) · [Original November 30 deposit](https://doi.org/10.5281/zenodo.24682705) · [Left to Solve research note 681045](https://lefttosolve.com/api/desk/board?problem=IrvingLeather.irving_leather_pow_two&since=681044)
